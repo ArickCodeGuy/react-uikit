@@ -1,0 +1,48 @@
+@use '../../assets/styles/vars' as *;
+
+.KInputColor {
+  --k-input-color-swatch-size: 16px;
+
+  position: relative;
+  display: inline-block;
+  width: 100%;
+
+  // Room for the swatch before the text
+  .KInput input {
+    padding-left: calc(
+      #{$block-padding-left} + var(--k-input-color-swatch-size) + 8px
+    );
+  }
+
+  &-swatch {
+    position: absolute;
+    top: 50%;
+    left: $block-padding-left;
+    translate: 0 -50%;
+    width: var(--k-input-color-swatch-size);
+    height: var(--k-input-color-swatch-size);
+    border-radius: 4px;
+    background-color: var(--k-input-color-value);
+    // Visible on any background, also when the color equals the field color
+    box-shadow: 0 0 0 1px rgba(var(--rgba-contrast), 0.4);
+    pointer-events: none;
+  }
+
+  // Invisible, over the whole field: clicks on the field land on it
+  // and the browser opens its picker anchored to the field
+  &-native {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    opacity: 0;
+    cursor: pointer;
+
+    &:disabled {
+      cursor: not-allowed;
+    }
+  }
+}

@@ -226,7 +226,7 @@ package contains only `dist/` and `src/assets/styles/_vars.scss`.
 ## Acknowledgments
 
 [ArickCodeGuy/readme-template](https://github.com/ArickCodeGuy/readme-template) for this README's structure  
-[Font Awesome Free](https://fontawesome.com/) icons
+[Font Awesome Free](https://fontawesome.com/) icons  
 Initially copied a lot of config files and dependencies from [gravity-ui/uikit](https://github.com/gravity-ui/uikit)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
